@@ -1,12 +1,12 @@
 {
   "version": 11,
   "app": {
-    "latest_version": "1.7.6",
+    "latest_version": "1.7.8",
     "min_version": "1.7.2",
-    "apk_url": "https://github.com/y3fd/strongvpn-releases/releases/download/v1.7.6/StrongVPN-arm64-v1.7.6.apk",
-    "apk_arm64_url": "https://github.com/y3fd/strongvpn-releases/releases/download/v1.7.6/StrongVPN-arm64-v1.7.6.apk",
-    "apk_arm7_url": "https://github.com/y3fd/strongvpn-releases/releases/download/v1.7.6/StrongVPN-arm7-v1.7.6.apk",
-    "apk_universal_url": "https://github.com/y3fd/strongvpn-releases/releases/download/v1.7.6/StrongVPN-universal-v1.7.6.apk"
+    "apk_url": "https://github.com/y3fd/strongvpn-releases/releases/download/v1.7.8/StrongVPN-arm64-v1.7.8.apk",
+    "apk_arm64_url": "https://github.com/y3fd/strongvpn-releases/releases/download/v1.7.8/StrongVPN-arm64-v1.7.8.apk",
+    "apk_arm7_url": "https://github.com/y3fd/strongvpn-releases/releases/download/v1.7.8/StrongVPN-arm7-v1.7.8.apk",
+    "apk_universal_url": "https://github.com/y3fd/strongvpn-releases/releases/download/v1.7.8/StrongVPN-universal-v1.7.8.apk"
   },
   "announcement": {
     "id": 1001,
