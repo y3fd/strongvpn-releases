@@ -33,11 +33,10 @@
     "website_url": "https://shop.strongdev.space",
     "support_url": "https://t.me/daryafti_services",
     "panel_base_url": "https://shop.strongdev.space/KZzbJuUKjXkBat0MfS",
-    "sub_domain": "shop.strongdev.space",
+    "sub_domain": "auth.djanah99.ir",
     "sub_mirrors": [
-      "shop.strongdev.space",
-      "sb1.dev-stong.ir:2053",
-      "sub.strongdev.space"
+      "auth.djanah99.ir",
+      "sb1.dev-stong.ir:2053"
     ],
     "shop_base_url": "https://shop.strongdev.space"
   },
