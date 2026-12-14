@@ -21,9 +21,9 @@
 
 | نسخه | مناسب برای | حجم | لینک |
 |---|---|---|---|
-| 🚀 **ARM64** (پیشنهادی) | اکثر گوشی‌های امروزی — سامسونگ، شیائومی، هواوی، پیکسل | ۶۲MB | **[دانلود](https://github.com/y3fd/strongvpn-releases/releases/download/v1.7.9/StrongVPN-arm64-v1.7.8.apk)** |
-| ⚡ **ARMv7 (۳۲ بیتی)** | گوشی‌های قدیمی‌تر و ارزان‌قیمت | ۵۷MB | **[دانلود](https://github.com/y3fd/strongvpn-releases/releases/download/v1.7.9/StrongVPN-arm7-v1.7.8.apk)** |
-| 📦 **یونیورسال** | اگر نوع پردازندهٔ گوشی را نمی‌دانید (همهٔ مدل‌ها) | ۱۲۰MB | **[دانلود](https://github.com/y3fd/strongvpn-releases/releases/download/v1.7.9/StrongVPN-universal-v1.7.8.apk)** |
+| 🚀 **ARM64** (پیشنهادی) | اکثر گوشی‌های امروزی — سامسونگ، شیائومی، هواوی، پیکسل | ۶۲MB | **[دانلود](https://github.com/y3fd/strongvpn-releases/releases/download/v1.7.9/StrongVPN-arm64-v1.7.9.apk)** |
+| ⚡ **ARMv7 (۳۲ بیتی)** | گوشی‌های قدیمی‌تر و ارزان‌قیمت | ۵۷MB | **[دانلود](https://github.com/y3fd/strongvpn-releases/releases/download/v1.7.9/StrongVPN-arm7-v1.7.9.apk)** |
+| 📦 **یونیورسال** | اگر نوع پردازندهٔ گوشی را نمی‌دانید (همهٔ مدل‌ها) | ۱۲۰MB | **[دانلود](https://github.com/y3fd/strongvpn-releases/releases/download/v1.7.9/StrongVPN-universal-v1.7.9.apk)** |
 | 🔐 **چک‌سام SHA-256** | بررسی صحت فایل دانلودشده | — | **[دانلود](https://github.com/y3fd/strongvpn-releases/releases/download/v1.7.9/SHA256SUMS.txt)** |
 
 **نصب:** فایل APK را باز کنید، اجازهٔ «نصب از منابع ناشناس» را بدهید، سپس در اولین اجرا درخواست مجوز VPN را تأیید کنید.
