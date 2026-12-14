@@ -10,27 +10,27 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-1.7.9-10D876" alt="version" />
+  <img src="https://img.shields.io/badge/version-1.7.10-10D876" alt="version" />
   <img src="https://img.shields.io/badge/platform-Android%208%2B-3DDC84" alt="android" />
   <img src="https://img.shields.io/badge/core-Xray%20v26.10.21-5A67D8" alt="core" />
 </p>
 
 ---
 
-## 📥 دانلود آخرین نسخه (v1.7.9)
+## 📥 دانلود آخرین نسخه (v1.7.10)
 
 | نسخه | مناسب برای | حجم | لینک |
 |---|---|---|---|
-| 🚀 **ARM64** (پیشنهادی) | اکثر گوشی‌های امروزی — سامسونگ، شیائومی، هواوی، پیکسل | ۶۲MB | **[دانلود](https://github.com/y3fd/strongvpn-releases/releases/download/v1.7.9/StrongVPN-arm64-v1.7.9.apk)** |
-| ⚡ **ARMv7 (۳۲ بیتی)** | گوشی‌های قدیمی‌تر و ارزان‌قیمت | ۵۷MB | **[دانلود](https://github.com/y3fd/strongvpn-releases/releases/download/v1.7.9/StrongVPN-arm7-v1.7.9.apk)** |
-| 📦 **یونیورسال** | اگر نوع پردازندهٔ گوشی را نمی‌دانید (همهٔ مدل‌ها) | ۱۲۰MB | **[دانلود](https://github.com/y3fd/strongvpn-releases/releases/download/v1.7.9/StrongVPN-universal-v1.7.9.apk)** |
-| 🔐 **چک‌سام SHA-256** | بررسی صحت فایل دانلودشده | — | **[دانلود](https://github.com/y3fd/strongvpn-releases/releases/download/v1.7.9/SHA256SUMS.txt)** |
+| 🚀 **ARM64** (پیشنهادی) | اکثر گوشی‌های امروزی — سامسونگ، شیائومی، هواوی، پیکسل | ۶۲MB | **[دانلود](https://github.com/y3fd/strongvpn-releases/releases/download/v1.7.10/StrongVPN-arm64-v1.7.10.apk)** |
+| ⚡ **ARMv7 (۳۲ بیتی)** | گوشی‌های قدیمی‌تر و ارزان‌قیمت | ۵۷MB | **[دانلود](https://github.com/y3fd/strongvpn-releases/releases/download/v1.7.10/StrongVPN-arm7-v1.7.10.apk)** |
+| 📦 **یونیورسال** | اگر نوع پردازندهٔ گوشی را نمی‌دانید (همهٔ مدل‌ها) | ۱۲۰MB | **[دانلود](https://github.com/y3fd/strongvpn-releases/releases/download/v1.7.10/StrongVPN-universal-v1.7.10.apk)** |
+| 🔐 **چک‌سام SHA-256** | بررسی صحت فایل دانلودشده | — | **[دانلود](https://github.com/y3fd/strongvpn-releases/releases/download/v1.7.10/SHA256SUMS.txt)** |
 
 **نصب:** فایل APK را باز کنید، اجازهٔ «نصب از منابع ناشناس» را بدهید، سپس در اولین اجرا درخواست مجوز VPN را تأیید کنید.
 
 ---
 
-## ✨ تازه در نسخهٔ ۱.۷.۹
+## ✨ تازه در نسخهٔ ۱.۷.۱۰
 
 - **حجم و زمان دقیق و همیشه به‌روز:** با زدن «بروزرسانی اشتراک»، حجم مصرفی، حجم کل و زمان اعتبار مستقیماً از سرور اشتراک خوانده می‌شود و همیشه هماهنگ با پنل نمایش داده می‌شود.
 - **بروزرسانی سریع‌تر:** همگام‌سازی اطلاعات اشتراک و لیست سرورها بدون تأخیر انجام می‌شود.
@@ -54,6 +54,7 @@
 
 ## 🧾 تاریخچهٔ نسخه‌ها
 
+- **v1.7.10** — دریافت تنظیمات و آپدیت مستقیم از گیت‌هاب
 - **v1.7.9** — بروزرسانی خودکار متناسب با معماری گوشی (ARM64 / ARMv7 / یونیورسال)، مدیریت چند اشتراک و جابه‌جایی بین آن‌ها، نمایش فوری وضعیت اشتراک پس از تمدید، انتخاب سریع‌تر بهترین سرور
 - **v1.7.8** — حجم و زمان دقیق از لینک اشتراک، بروزرسانی خودکار هر ۱ ساعت، نمایش درست اشتراک نامحدود
 - **v1.7.7** — اتصال پایدار در جابه‌جایی بین اپلیکیشن‌ها، بازیابی خودکار اتصال، سرویس بهینه در پس‌زمینه، مصرف کمتر اینترنت در حالت بی‌کاری، هستهٔ سبک‌تر
